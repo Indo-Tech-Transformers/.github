@@ -1,68 +1,59 @@
-<div align="center">
+<img src="assets/indotech-logo.png" alt="Indo Tech Transformers Limited" height="48" />
 
-<img src="assets/indotech-logo.png" alt="Indo Tech" height="64" />
+# Indo Tech Transformers Limited
 
-### Powering India since 1975
+Indo Tech Transformers Limited (ITTL) designs, manufactures and tests power, distribution and
+special-application transformers for utilities, industry and the renewable energy sector in
+India and international markets. The INDO-TECH brand was established in 1975, and the company
+was incorporated as a public limited company in 1992. Manufacturing and testing operations are
+based in Kancheepuram, Tamil Nadu.
 
-**Indo Tech Transformers Limited** · Kancheepuram, Tamil Nadu, India
+This GitHub organization is maintained by the **ITTL Digitalization Team**, which develops and
+supports the company's internal software.
 
-[![Website](https://img.shields.io/badge/indo--tech.com-ED1C24?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.indo-tech.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/indotechtransformersltd/)
-[![Email](https://img.shields.io/badge/Contact_us-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ittldigitalization@indo-tech.com)
+<img src="assets/indotech-plant.png" alt="Indo Tech Transformers manufacturing facility, Kancheepuram" width="100%" />
 
-</div>
+## At a glance
 
-<img src="assets/indotech-plant.png" alt="Indo Tech Transformers plant, Kancheepuram" width="100%" />
-
-## Who we are
-
-Indo Tech Transformers Limited (ITTL) is one of Southern India's leading transformer
-manufacturers. The INDO-TECH brand began in 1975 as Indo Tech Electric Company and was
-incorporated as a public limited company in 1992. From our plant in Kancheepuram we design,
-build and test power, distribution, inverter, converter and special-application transformers
-for utilities, EPCs, renewables and heavy industry, in India and abroad.
-
-<table>
-  <tr>
-    <td align="center"><h3>50+</h3>years of transformer<br/>manufacturing</td>
-    <td align="center"><h3>66,000+</h3>transformers<br/>built</td>
-    <td align="center"><h3>250 MVA</h3>highest rating<br/>delivered</td>
-    <td align="center"><h3>NABL</h3>accredited<br/>testing lab</td>
-  </tr>
-</table>
-
-## Digitalization at ITTL
-
-The **ITTL Digitalization Team** turns fifty years of manufacturing know-how into software.
-We replace paper registers and spreadsheets with secure, reliable software for the shop floor
-and the offices.
-
-| Focus area | What it means for us |
+| | |
 |---|---|
-| 🏭 **Smart manufacturing** | Real-time visibility of production, quality and testing on the shop floor |
-| 🔗 **Connected operations** | One flow of data from order to engineering, production and delivery |
-| 📊 **Data and analytics** | Dashboards and reports that turn plant data into decisions |
-| 🤖 **Automation** | Taking repetitive manual work out of engineering and administration |
-| 👥 **People and workplace** | Digital tools that make everyday work simpler for our employees |
-| 🔒 **Security and reliability** | Software built for 24/7 industrial use, with data protection by design |
+| **Established** | 1975 |
+| **Headquarters and manufacturing** | Kancheepuram, Tamil Nadu, India |
+| **Transformers manufactured** | More than 66,000 |
+| **Ratings** | Up to 250 MVA |
+| **Testing** | NABL-accredited laboratory |
+| **Markets** | Transmission, generation, renewables, utilities and industry |
 
-**What we work with:** web applications · cloud and on-premise databases · desktop
-software · office automation · AI-assisted tools
+## Digital transformation
 
-## How we work
+The Digitalization Team builds secure, dependable software that supports Indo Tech's
+manufacturing and business operations. Our work focuses on:
 
-- **Private by default.** Production code is internal to Indo Tech employees and authorised partners.
-- **Reviewed changes.** Every change goes through a pull request and is reviewed by a code owner.
-- **Conventional commits.** Commit messages follow `type(scope): summary`, for example `feat(reports): add monthly summary`.
-- **Branching.** `main` is what runs in production. Work happens on `feature/*`, `fix/*` and `release/*` branches.
-- **Security first.** Secrets stay in environment files and are never committed. Report issues through our [security policy](https://github.com/Indo-Tech-Transformers/.github/blob/main/SECURITY.md).
+- **Manufacturing operations:** visibility of production, quality and testing on the shop floor
+- **Connected processes:** a consistent flow of information from order to delivery
+- **Data and analytics:** reporting that supports timely, informed decisions
+- **Process automation:** reducing manual effort in engineering and administration
+- **Workplace solutions:** digital tools that support employees in their daily work
+- **Security and reliability:** systems designed for continuous industrial use, with data protection by design
 
-## Get in touch
+## Policies
 
-- **Software and access:** [ittldigitalization@indo-tech.com](mailto:ittldigitalization@indo-tech.com)
-- **Products and sales:** [www.indo-tech.com](https://www.indo-tech.com)
-- **24/7 transformer service:** 044 – 2728 1840 · [raise a service request](https://www.indo-tech.com/raise-a-transformer-complaint/)
+- [Contributing guidelines](https://github.com/Indo-Tech-Transformers/.github/blob/main/CONTRIBUTING.md)
+- [Security policy](https://github.com/Indo-Tech-Transformers/.github/blob/main/SECURITY.md)
+- [Code of conduct](https://github.com/Indo-Tech-Transformers/.github/blob/main/CODE_OF_CONDUCT.md)
+- [Support](https://github.com/Indo-Tech-Transformers/.github/blob/main/SUPPORT.md)
 
-<div align="center">
-<sub>© Indo Tech Transformers Limited. All rights reserved.</sub>
-</div>
+## Contact
+
+| | |
+|---|---|
+| **Corporate website** | [www.indo-tech.com](https://www.indo-tech.com) |
+| **LinkedIn** | [Indo Tech Transformers Limited](https://www.linkedin.com/company/indotechtransformersltd/) |
+| **Digitalization Team** | [ittldigitalization@indo-tech.com](mailto:ittldigitalization@indo-tech.com) |
+| **Customer service (24/7)** | +91 44 2728 1840 · [Service request](https://www.indo-tech.com/raise-a-transformer-complaint/) |
+
+To report a security vulnerability, follow the [security policy](https://github.com/Indo-Tech-Transformers/.github/blob/main/SECURITY.md). Do not open a public issue.
+
+---
+
+<sub>© Indo Tech Transformers Limited. All rights reserved. Product names and trademarks are the property of their respective owners.</sub>
