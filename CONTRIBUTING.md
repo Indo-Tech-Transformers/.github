@@ -8,7 +8,7 @@ Contributions are made by ITTL employees and authorised partners only.
 | Branch | Use |
 |---|---|
 | `main` | Production. Always deployable. Changed only through pull requests. |
-| `feature/<short-name>` | New features, e.g. `feature/gate-pass-print` |
+| `feature/<short-name>` | New features, e.g. `feature/export-to-pdf` |
 | `fix/<short-name>` | Bug fixes, e.g. `fix/login-timeout` |
 | `release/<version>` or `UAT-*` | Release candidates and user acceptance testing |
 | `hotfix/<short-name>` | Urgent production fixes, branched from `main` |
@@ -25,7 +25,7 @@ Use [Conventional Commits](https://www.conventionalcommits.org/):
 
 Types: `feat`, `fix`, `docs`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`.
 
-Examples: `feat(work-orders): add MVA filter` · `fix(kiosk): keep lock screen on all desktops`
+Examples: `feat(reports): add date filter` · `fix(auth): handle expired sessions`
 
 ## Pull requests
 
