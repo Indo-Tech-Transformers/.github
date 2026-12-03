@@ -46,7 +46,7 @@ and the offices.
 | 👥 **People and workplace** | Digital tools that make everyday work simpler for our employees |
 | 🔒 **Security and reliability** | Software built for 24/7 industrial use, with data protection by design |
 
-**What we work with:** web applications · cloud and on-premise databases · desktop and kiosk
+**What we work with:** web applications · cloud and on-premise databases · desktop
 software · office automation · AI-assisted tools
 
 ## How we work
